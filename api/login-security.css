@@ -1,0 +1,99 @@
+@media screen {
+  .app-shell.dashboard-shell .logout-control { display:inline-flex; align-items:center; justify-content:center; gap:7px; min-height:38px; padding:8px 12px; border:1px solid #b9d1e1; border-radius:9px; color:#075386; background:#eff7fc; font-size:.8125rem; font-weight:600; white-space:nowrap; }
+  .app-shell.dashboard-shell .logout-control:hover { background:#dcefff; border-color:#7faac8; }
+  .app-shell.dashboard-shell .logout-control:disabled { opacity:.55; cursor:wait; }
+  .app-shell.dashboard-shell .sidebar-logout { width:100%; margin-top:14px; justify-content:flex-start; padding:11px 13px; min-height:42px; }
+  .app-shell.dashboard-shell .login-security-banner { display:flex; align-items:center; gap:12px; padding:12px 15px; margin:0 0 18px; border:1px solid #f0d9ac; border-radius:11px; background:#fff7e9; color:#754b17; font-size:.8125rem; }
+  .login-security-banner > svg { flex-shrink:0; }
+  .login-security-banner strong { display:block; color:#714712; }
+  .login-security-banner p { margin:3px 0 0; color:#765c37; line-height:1.5; }
+  .login-security-banner button { margin-left:auto; flex-shrink:0; border:0; background:transparent; color:#075386; font:inherit; font-weight:600; text-decoration:underline; text-underline-offset:3px; }
+  .login-security-settings { margin-bottom:23px; overflow:hidden; }
+  .login-security-settings .panel-head { background:linear-gradient(110deg,#edf7ff,#f2ecff); }
+  .login-security-settings-body { display:flex; align-items:flex-start; gap:16px; padding:23px; }
+  .security-settings-icon { flex-shrink:0; width:51px; height:51px; border-radius:14px; display:grid; place-items:center; background:#e5ddfa; color:#59369b; }
+  .login-security-settings-body h3 { margin:0 0 7px; font-size:.95rem; color:#243746; }
+  .login-security-settings-body p { margin:0; max-width:750px; font-size:.875rem; line-height:1.7; color:#526b7b; }
+  .login-security-settings-body > .btn { margin-left:auto; white-space:nowrap; }
+  .security-rule-chips { display:flex; gap:9px; flex-wrap:wrap; margin-top:14px; }
+  .security-rule-chips > span { display:flex; align-items:center; gap:6px; border:1px solid #e0e8ef; background:#f8fafc; border-radius:7px; padding:6px 9px; font-size:.75rem; color:#455f71; }
+  .security-setup-detail { padding:15px 23px; background:#fffaef; border-top:1px solid #f0e2c2; color:#70542a; font-size:.8125rem; }
+  .security-setup-detail p { margin:5px 0 0; line-height:1.7; }
+  .login-security-page { min-height:100dvh; padding:32px 6vw 22px; background:radial-gradient(ellipse at 5% 20%,#e1f2ff 0,transparent 38%),radial-gradient(ellipse at 94% 85%,#edf4da 0,transparent 36%),#f5f8fb; color:#243746; }
+  .login-security-header { display:flex; align-items:center; gap:22px; max-width:1090px; margin:0 auto 32px; }
+  .login-security-header img { width:184px; height:auto; }
+  .login-security-header > span { border-left:1px solid #cedce6; padding-left:22px; color:#5f7788; font-size:.75rem; letter-spacing:1.6px; }
+  .login-security-card { display:grid; grid-template-columns:.95fr 1.05fr; max-width:1090px; min-height:638px; margin:auto; border:1px solid #dce6ed; border-radius:24px; background:#fff; overflow:hidden; box-shadow:0 18px 65px #244c6b10; }
+  .login-security-story { position:relative; overflow:hidden; padding:50px 45px 42px; background:linear-gradient(145deg,#073f68 0%,#075386 48%,#147d80 100%); color:white; }
+  .login-security-kicker { display:inline-flex; gap:8px; align-items:center; color:#d7eeff; font-size:.6875rem; letter-spacing:1.65px; }
+  .login-security-story h1 { position:relative; z-index:1; color:#fff; font-size:clamp(2.1rem,3.5vw,3rem); font-weight:500; line-height:1.22; letter-spacing:-1.5px; margin:44px 0 23px; }
+  .login-security-story h1 span { color:#c4ee8f; }
+  .login-security-story p { position:relative; z-index:1; max-width:295px; margin:0; color:#e0eef7; font-size:.9375rem; line-height:1.8; }
+  .login-security-story ul { position:relative; z-index:1; display:grid; gap:16px; padding:0; margin:40px 0 25px; list-style:none; font-size:.8125rem; }
+  .login-security-story li { display:flex; align-items:center; gap:9px; }
+  .login-security-story li svg { color:#c4ee8f; flex-shrink:0; }
+  .security-story-mark { position:absolute; right:-15px; bottom:-14px; width:200px; height:200px; border:1px solid #ffffff20; border-radius:50%; display:grid; place-items:center; color:#ffffff16; box-shadow:0 0 0 35px #ffffff06,0 0 0 70px #ffffff04; }
+  .login-security-form { padding:41px 46px 32px; align-self:center; }
+  .security-mail-icon { display:grid; place-items:center; width:58px; height:58px; background:linear-gradient(135deg,#e1f0ff,#e8e2ff); border:1px solid #d6e6f2; color:#075386; border-radius:16px; margin-bottom:22px; }
+  .security-status-pill { display:inline-block; color:#537384; font-size:.6875rem; letter-spacing:1.1px; font-weight:600; margin-bottom:9px; }
+  .security-status-pill.preview { color:#795816; }
+  .login-security-form h2 { font-size:1.7rem; letter-spacing:-.65px; font-weight:600; margin:0 0 10px; color:#173c57; }
+  .login-security-form > p { margin:0 0 18px; font-size:.875rem; line-height:1.75; color:#627888; }
+  .login-security-form > p strong { color:#294f69; white-space:nowrap; }
+  .security-preview-note { display:flex; align-items:center; gap:10px; padding:11px 12px; border:1px solid #e9d49d; border-radius:9px; background:#fff8e7; color:#725014; font-size:.8125rem; line-height:1.6; margin:15px 0; }
+  .security-preview-note svg { flex-shrink:0; }
+  .security-inline-notice { font-size:.8125rem; line-height:1.6; color:#23654d; margin:12px 0; }
+  .security-inline-error { display:flex; gap:8px; align-items:flex-start; margin:12px 0; padding:10px 12px; background:#fff1ef; border:1px solid #f4d4cf; border-radius:8px; font-size:.8125rem; line-height:1.6; color:#9c3d31; }
+  .security-inline-error svg { flex-shrink:0; margin-top:1px; }
+  .login-security-form form { margin-top:20px; }
+  .login-security-form form > label { display:block; font-size:.8125rem; font-weight:600; color:#345469; margin:0 0 8px; }
+  .login-security-form .security-code-input { width:100%; height:63px; border:1px solid #b7ccdc; border-radius:11px; background:#fbfdff; text-align:center; font-size:1.75rem; font-weight:500; letter-spacing:14px; padding:8px 2px 8px 16px; color:#075386; outline-offset:3px; }
+  .security-code-input::placeholder { color:#a3b7c5; opacity:1; }
+  .security-code-input:focus { border-color:#1479c9; outline:2px solid #1479c940; }
+  .security-code-hint { display:flex; align-items:center; gap:5px; font-size:.75rem; color:#617789; margin:9px 0 20px; }
+  .login-security-form .security-verify-button { width:100%; min-height:45px; background:#075386; color:#fff; border-color:#075386; border-radius:9px; font-weight:500; }
+  .security-verify-button:disabled { opacity:.5; cursor:not-allowed; }
+  .security-resend { display:flex; align-items:center; justify-content:center; gap:7px; width:100%; margin:15px 0 0; padding:6px; border:0; background:transparent; font:inherit; font-size:.8125rem; font-weight:500; color:#075386; }
+  .security-resend:disabled { color:#7b8d98; cursor:not-allowed; }
+  .security-session-note { display:flex; align-items:flex-start; gap:8px; border-top:1px solid #e6ecf1; padding-top:17px; margin:21px 0 15px; color:#657c8c; font-size:.75rem; line-height:1.6; }
+  .security-session-note svg { flex-shrink:0; margin-top:2px; }
+  .security-log-out { display:flex; align-items:center; justify-content:center; gap:7px; background:transparent; border:0; color:#42667f; font:inherit; font-size:.8125rem; font-weight:500; padding:8px 0; }
+  .security-log-out:disabled { opacity:.55; cursor:wait; }
+  .login-security-page > footer { text-align:center; margin:24px 0 0; font-size:.75rem; color:#637e90; }
+  .logout-error-dialog { width:min(440px,calc(100vw - 32px)); padding:28px; background:#fff; border-radius:18px; border:1px solid #dce6ef; box-shadow:0 20px 70px #173a6633; }
+  .logout-error-dialog h2 { font-size:1.25rem; margin:14px 0 10px; color:#173c57; }
+  .logout-error-dialog p { font-size:.875rem; line-height:1.7; color:#566e80; }
+  .logout-error-dialog .row-actions { margin-top:22px; flex-wrap:wrap; }
+  @media (max-width:1000px) {
+    .app-shell.dashboard-shell .topbar-right { gap:9px; }
+    .app-shell.dashboard-shell .topbar-profile-copy { display:none; }
+    .login-security-settings-body { flex-wrap:wrap; }
+    .login-security-settings-body > div { flex:1; min-width:190px; }
+    .login-security-settings-body > .btn { margin-left:67px; }
+    .login-security-story { padding:40px 30px; }
+    .login-security-form { padding:35px 30px; }
+  }
+  @media (max-width:700px) {
+    .login-security-page { padding:24px 18px; }
+    .login-security-header { justify-content:center; flex-wrap:wrap; gap:10px; margin-bottom:24px; }
+    .login-security-header img { width:164px; }
+    .login-security-header > span { font-size:.625rem; padding-left:13px; }
+    .login-security-card { display:block; min-height:0; max-width:470px; border-radius:18px; }
+    .login-security-story { display:none; }
+    .login-security-form { padding:28px 25px 25px; }
+    .login-security-form h2 { font-size:1.55rem; }
+    .security-mail-icon { width:50px; height:50px; margin-bottom:19px; }
+    .app-shell.dashboard-shell .topbar-profile { display:none; }
+    .app-shell.dashboard-shell .logout-control { font-size:.75rem; padding:8px 9px; min-height:38px; gap:5px; }
+    .app-shell.dashboard-shell .sidebar-logout { padding:11px 13px; font-size:.8125rem; }
+    .app-shell.dashboard-shell .login-security-banner { align-items:flex-start; flex-wrap:wrap; gap:9px; }
+    .login-security-banner > div { flex:1; min-width:190px; }
+    .login-security-banner button { margin-left:29px; }
+    .login-security-settings .panel-head { align-items:flex-start; flex-direction:column; gap:12px; }
+    .login-security-settings-body { padding:18px; gap:12px; }
+    .security-settings-icon { width:42px; height:42px; }
+    .login-security-settings-body > .btn { margin-left:54px; }
+    .security-setup-detail { padding:15px 18px; }
+  }
+}
+@media print { .logout-control,.login-security-banner,.login-security-page { display:none!important; } }

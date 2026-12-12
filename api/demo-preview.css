@@ -1,0 +1,103 @@
+/* Demo-only controls: switch the role and named sample user without changing live access. */
+.app-shell.dashboard-shell .demo-banner.demo-preview-banner {
+  display:grid;
+  grid-template-columns:minmax(195px,250px) minmax(0,1fr);
+  align-items:center;
+  gap:18px;
+  padding-top:13px;
+  padding-bottom:13px;
+  background:#edf5fa;
+  border-bottom:1px solid #dce9f1;
+}
+.app-shell.dashboard-shell .demo-preview-banner > .demo-preview-intro {
+  display:flex;
+  align-items:center;
+  justify-content:flex-start;
+  gap:10px;
+  min-width:0;
+}
+.demo-preview-banner .demo-preview-intro > svg { flex:0 0 auto; color:#287a9d; }
+.demo-preview-banner .demo-preview-intro > div { display:grid; gap:3px; min-width:0; }
+.demo-preview-banner .demo-preview-intro strong { font-size:.875rem; line-height:1.4; font-weight:600; color:#245671; }
+.demo-preview-banner .demo-preview-intro span { font-size:.8125rem; line-height:1.4; color:#627e90; }
+.app-shell.dashboard-shell .demo-preview-banner > .demo-preview-controls {
+  display:flex;
+  flex-wrap:wrap;
+  align-items:flex-end;
+  justify-content:flex-end;
+  gap:10px;
+  min-width:0;
+}
+.app-shell.dashboard-shell .demo-preview-banner .demo-preview-controls label {
+  display:flex;
+  flex:0 1 185px;
+  flex-direction:column;
+  align-items:flex-start;
+  gap:4px;
+  min-width:0;
+  font-size:.8125rem;
+  line-height:1.3;
+  font-weight:500;
+  color:#506d80;
+}
+.app-shell.dashboard-shell .demo-preview-banner .demo-preview-controls select {
+  width:100%;
+  min-width:0;
+  max-width:none;
+  min-height:36px;
+  padding:6px 30px 6px 10px;
+  border:1px solid #cddfe9;
+  border-radius:7px;
+  background-color:#fff;
+  color:#294d63;
+  font-size:.875rem;
+  font-weight:450;
+  text-overflow:ellipsis;
+}
+.app-shell.dashboard-shell .demo-preview-banner .demo-preview-controls button,
+.app-shell.dashboard-shell .demo-preview-banner .demo-preview-controls > a {
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:5px;
+  min-height:36px;
+  padding:6px 10px;
+  border:1px solid transparent;
+  border-radius:7px;
+  color:#316580;
+  font-size:.875rem;
+  line-height:1.3;
+  text-decoration:none;
+}
+.app-shell.dashboard-shell .demo-preview-banner .demo-preview-controls .demo-sample-week {
+  border-color:#cbdfea;
+  background:#fff;
+  font-weight:550;
+}
+.demo-preview-banner .demo-preview-controls button:hover,
+.demo-preview-banner .demo-preview-controls > a:hover { background:#e0edf5; }
+.demo-preview-banner .demo-preview-controls button:focus-visible,
+.demo-preview-banner .demo-preview-controls > a:focus-visible,
+.demo-preview-banner .demo-preview-controls select:focus-visible { outline:2px solid #2480ad; outline-offset:2px; }
+.demo-preview-banner .demo-preview-controls button:disabled { opacity:.55; cursor:wait; }
+
+@media (max-width:1450px) {
+  .app-shell.dashboard-shell .demo-banner.demo-preview-banner { grid-template-columns:minmax(0,1fr); gap:10px; }
+  .demo-preview-banner .demo-preview-intro > div { display:flex; flex-wrap:wrap; align-items:baseline; gap:4px 10px; }
+  .app-shell.dashboard-shell .demo-preview-banner > .demo-preview-controls { justify-content:flex-start; }
+  .app-shell.dashboard-shell .demo-preview-banner .demo-preview-controls label { flex-basis:190px; }
+}
+@media (max-width:760px) {
+  .app-shell.dashboard-shell .demo-banner.demo-preview-banner { gap:9px; padding-top:10px; padding-bottom:10px; }
+  .app-shell.dashboard-shell .demo-preview-banner > .demo-preview-intro { width:auto; gap:7px; }
+  .demo-preview-banner .demo-preview-intro span { display:none; }
+  .app-shell.dashboard-shell .demo-preview-banner > .demo-preview-controls { display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:8px; width:100%; }
+  .app-shell.dashboard-shell .demo-preview-banner .demo-preview-controls label { grid-column:span 3; width:100%; }
+  .app-shell.dashboard-shell .demo-preview-banner .demo-preview-controls select { min-height:36px; }
+  .app-shell.dashboard-shell .demo-preview-banner .demo-preview-controls button,
+  .app-shell.dashboard-shell .demo-preview-banner .demo-preview-controls > a { grid-column:span 2; min-width:0; min-height:32px; padding:5px 3px; text-align:center; }
+  .demo-preview-banner .demo-sample-week > svg,
+  .demo-preview-banner .demo-reset > svg,
+  .demo-preview-banner .demo-preview-controls > a > svg { display:none; }
+}
+@media print { .app-shell.dashboard-shell .demo-banner.demo-preview-banner { display:none!important; } }
