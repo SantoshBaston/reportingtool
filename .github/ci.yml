@@ -1,0 +1,41 @@
+name: Application checks
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: checks-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - name: Set up Node.js
+        uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - name: Install locked dependencies
+        run: npm run install:ci
+      - name: Check TypeScript
+        run: npm run typecheck
+      - name: Run application tests
+        run: npm test
+      - name: Build application
+        run: npm run build
+
+# This workflow validates source only. Independent hosting requires the
+# runtime, real database binding and verified authentication described
+# in GITHUB_SETUP.md. No production deployment credentials are used here.
